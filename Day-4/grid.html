@@ -4,14 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>grid</title>
+<style>
+    .container {
+        
+        background-color: rgb(187, 137, 137);
+        padding: 20px;
+        height: 500px;
+        
+        display: grid;
+        /*grid-template-columns:auto auto auto auto auto;*/
+       /* grid-template-columns:5px 5px 5px 5px 5px; */
+         /*grid-template-columns:1fr 1fr 1fr 1fr 1fr; */     
+        /*grid-template-columns:repeat(5,200px);*/
+        grid-template-columns:repeat(4,minmax(25px,15px));
+        grid-template-rows: 100px;
+        gap: 10px;
+        justify-content:  center;
+        align-content: first baseline;
+        
+        
+    }
+</style>
 </head>
 <body>
     <div class="container">
-        <div style="background-color: lightblue; padding: 10px; margin: 5px;">box </div>
-        <div style="background-color: lightgreen; padding: 10px; margin: 5px;">box </div>
-        <div style="background-color: lightcoral; padding: 10px; margin: 5px;">box </div>
-        <div style="background-color: lightyellow; padding: 10px; margin: 5px;">box </div>
-        <div style="background-color: lightpink; padding: 10px; margin: 5px;">box </div>
+        <div style="background-color: lightblue; ">box </div>
+        <div style="background-color: lightgreen;">box </div>
+        <div style="background-color: lightcoral;grid-column-start: 2; grid-column-end: 4;">box </div>
+        <div style="background-color: lightyellow;">box </div>
+        <div style="background-color: rgb(110, 56, 167);">box </div>
+         <div style="background-color: rgb(23, 176, 48);">box </div>
+          <div style="background-color: rgb(229, 77, 22);">box </div>
+           <div style="background-color: lightpink;">box </div>
             
     </div>
 </body>
