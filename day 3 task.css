@@ -1,0 +1,132 @@
+h1{
+    text-align: center;
+    text-decoration-style: solid RED;
+    text-decoration-line: underline;
+border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(197, 129, 41);
+    background-color: rgb(185, 123, 31);
+    padding-bottom: 30PX;
+    padding-top: 20PX;
+}
+.about{
+    text-align: justify;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color: brown;
+    font-size: larger;
+    margin-left: 10px;
+    text-decoration: solid red;
+    border-style: groove;
+    padding-left: 20px;
+
+
+
+}
+.flower
+{ text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+    font-style: italic;
+    color:crimson;
+    margin: 20px;
+    text-align: left;
+    font-style: italic;
+    color: rgb(139, 139, 189);
+    text-transform: capitalize;
+    margin: 20px;
+
+    
+
+}
+
+    
+
+
+   
+
+
+.img{
+    align-items: center;
+    width: 25%;
+    margin: 20px;
+}
+.web{
+text-align: left;
+font-size: larger;
+border-style: dotted;
+margin: 20px;
+padding-left: 10px;
+padding-bottom: 10px;
+color: rgb(67, 154, 125);
+background-color: beige;
+
+}
+.s{
+    font-size: larger;
+    font-style: normal;
+    color: rgb(154, 7, 100);
+    
+}
+
+
+
+
+    
+.table {
+    width: 80%;
+    
+color: rgb(186, 198, 226);
+    
+    padding: 10px;
+    border-radius: 10px;
+     border-top-style: groove;
+     background-color: rgb(22, 22, 43)
+   
+}
+th,td{
+    border-radius: 5px;
+    border-style:inset;
+    padding-top: 10px;
+    width: 8%;
+    height: 7%;
+}
+
+.video{
+    margin-top: 20px;
+    width: 50%;
+    height: 50%;
+    font-size: larger;
+    margin-left: 10px;
+    padding-bottom: 20px;
+}
+
+/*h3{
+    text-align: center;
+    font-size: medium;
+
+}*/
+.contact{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ 
+    margin-left: 2px;
+    padding-bottom: 10px;
+    
+    color: rgb(8, 66, 46);
+    background-color: rgba(4, 66, 45, 0.455);
+    font-size: large;
+    border-style: groove;
+    border-radius: 8%;
+    
+
+    border: 2px solid violet;
+    
+}
+.c{
+    text-transform: capitalize;
+    box-shadow: 2px;
+}
+/*.address {
+    text-align: center;
+}*/
