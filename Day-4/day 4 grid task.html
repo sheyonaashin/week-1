@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+<style>
+        .container {
+            padding: 20px;
+            
+            grid-gap: ;
+            height:800px;
+            width:800px;
+            color: rgb(163, 27, 27);
+            background-color: rgb(137, 187, 185);
+            font-size: 30px;
+           
+            justify-content: space-between;
+        }
+        .box{
+            width: 50%;
+            height: 50%;
+            display: grid;
+            
+            grid-template-columns: repeat(3, 2fr);
+            grid-template-rows: repeat(3, 2fr);
+             position: absolute ;top: 10px;bottom: 10px;
+           /* object-fit: scale-down;*/
+
+        }
+        .new{
+            color: rgb(163, 27, 27);
+            font-size: 30px;
+            font-weight: bold;
+            justify-content: right;
+
+        }
+        .badge {
+            
+            color: white;
+            padding: 2px;
+            margin-top: 5px;
+            margin-bottom:5px;
+            
+        
+            
+            font-size: 12px;
+            
+        }
+        .des{
+            color: rgb(200, 48, 48);
+            font-size: 10px;
+            
+            justify-content: space-between;
+
+        }
+        
+    
+    </style>
+
+</head>
+<body >
+    <div class="container">
+    <div class="box">
+       
+        <div style="background-color: lightblue; padding: 20px; margin: 10px;"><img src="https://cdn-icons-png.flaticon.com/512/837/837484.png" alt="Image" height="180px" width="200px"></div>
+        
+    <div  class="new"style="background-color: lightgreen; padding: 20px; margin: 10px;">
+       <SPan class="badge">new</SPan>
+        <h3>HOBBIES</h3>
+
+</div>
+    <div style="background-color: lightyellow; padding: 20px; margin: 10px;">
+        <p class="des"> Preserves the aspect ratio, and the image fills the container. Cuts overflowing content if needed.</p>
+    </div>
+    <div style="background-color: rgb(36, 25, 25); padding: 20px; margin: 10px;height: 150px;width: 200px;">box</div>
+     <div style="background-color: rgb(105, 104, 168); padding: 20px; margin: 10px;"`>box</div>
+      <div style="background-color: rgb(125, 212, 222); padding: 20px; margin: 10px;"`>box</div></div>
+    
+    </div>
+</body>
+</html>
